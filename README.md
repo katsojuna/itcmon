@@ -1,4 +1,4 @@
-# Interoperable Train Control Monitoring software v1.1
+# Interoperable Train Control Monitoring software v1.2
 
 Also see <https://github.com/katsojuna/itcwatch> for the ITC Watch program.
 
@@ -17,6 +17,12 @@ Please use Groups.IO PTCTalk for discussion of the software and related topics.
 The software was built with Cygwin.
 
 ----------------------------------------------------------------------------
+Updates in v1.2:
+  - small bug fixes in itcmon.exe only
+  - can double-click on WIU entry to edit its info instead of editing json files
+  - updated rrdata.json
+  - no other programs updated
+    
 Updates in v1.1:
   - minor bug fixes to most programs
   - mcr no longer uses AVX instructions so should work on older processors
