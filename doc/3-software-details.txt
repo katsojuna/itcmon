@@ -82,16 +82,18 @@ you can also select and load WIU data from any filename.
 
 When a new WIU is discovered, the program will try to automatically
 figure out which bits are signals or switches (it can get this wrong).
-When you hit "Save WIUs" it will write these guesses out to the wius
-subdirectory files.  Then you can go edit these entries to correct any
-mistakes it might have made, and to add a name if you figure out its
-location.  In this file you can label bit fields as "switch" (2 bits),
-"signal" (5 bits), or "hazard" or just "bit" (1 bit), followed by an
-ID string (usually a track number).  After editing your WIUs (or
-decoders.json) you can use the "reload decoders" button to read in the
-updates (which only apply to newly received packets).  Apparently,
-BNSF and UP mostly list switches followed by signals, and other
-railroads do it the opposite.
+[Update in v1.2: You can now edit the WIU entry info by
+double-clicking on the WIU line instead of editing the JSON file, and
+ignore most of the rest of this paragraph]. When you hit "Save WIUs"
+it will write these guesses out to the wius subdirectory files.  Then
+you can go edit these entries to correct any mistakes it might have
+made, and to add a name if you figure out its location.  In this file
+you can label bit fields as "switch" (2 bits), "signal" (5 bits), or
+"hazard" or just "bit" (1 bit), followed by an ID string (usually a
+track number).  After editing your WIUs (or decoders.json) you can use
+the "reload decoders" button to read in the updates (which only apply
+to newly received packets).  Apparently, BNSF and UP mostly list
+switches followed by signals, and other railroads do it the opposite.
 
 The RRDATA.JSON file maps railroad numbers (digits 2-4 of a Wayside ID)
 to a railroad name.  Then the Signals table for that railroad is used to
